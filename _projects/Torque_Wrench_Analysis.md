@@ -3,7 +3,7 @@
 title: "Torque Wrench Analysis"
 description: "Finite element analysis and engineering investigation."
 technologies: "ANSYS, MATLAB, SolidWorks"
-permalink: /projects/ansys-project/
+permalink: /projects/torque-wrench-analysis/
 ---
 
 ## Project Overview
