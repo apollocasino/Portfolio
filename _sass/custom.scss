@@ -300,6 +300,18 @@ main {
   background: $surface;
 }
 
+.project-card-placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  display: grid;
+  place-items: center;
+  border-radius: 4px;
+  background: $surface;
+  color: $muted;
+  font-size: .875rem;
+  text-align: center;
+}
+
 .project-card .card-title {
   font-size: 1rem;
   letter-spacing: -.01em;

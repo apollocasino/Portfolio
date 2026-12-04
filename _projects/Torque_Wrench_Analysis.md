@@ -6,7 +6,7 @@ technologies:
   - ANSYS
   - MATLAB
   - SolidWorks
-featured: false
+featured: true
 permalink: /projects/torque-wrench-analysis/
 ---
 

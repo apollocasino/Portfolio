@@ -13,6 +13,9 @@ name                     : Apollo Casino
 # what search engines and messaging apps show when someone shares your link.
 description              : "Mechanical engineering student at Cornell."
 
+url: "https://apollocasino.github.io"
+baseurl: "/Portfolio"
+
 # Theme and Style
 theme: jekyll-theme-minimal
 color_scheme: light # light/default, dark, aqua, or desert
@@ -44,6 +47,7 @@ plugins:
 # entries below are the defaults kept in place, not new ones.
 exclude:
   - README.md
+  - _templates/
   - assets/readme/
   - Gemfile
   - Gemfile.lock

@@ -9,7 +9,11 @@ The year is taken from the start of the filename, so 2024-robot-arm.md shows 202
 {%- assign year = p.path | split: "/" | last | slice: 0, 4 -%}
 {%- assign yearnum = year | plus: 0 -%}
 <a class="project-card" href="{{ p.url | relative_url }}">
-  <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+  {% if p.image and p.image != "" %}
+    <img src="{{ p.image | relative_url }}" alt="" loading="lazy">
+  {% else %}
+    <div class="project-card-placeholder" aria-hidden="true">Project image coming soon</div>
+  {% endif %}
   <{{ hl }} class="card-title">{{ p.title }}</{{ hl }}>
   {%- if p.description %}<p class="card-desc">{{ p.description }}</p>{% endif -%}
   <p class="card-meta">
