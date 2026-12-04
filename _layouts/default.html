@@ -9,10 +9,15 @@
   <meta name="description" content="{{ page.description | default: site.description }}">
   <meta property="og:title" content="{% if page.url == '/' %}{{ site.title }}{% else %}{{ page.title }}{% endif %}">
   <meta property="og:description" content="{{ page.description | default: site.description }}">
-  <meta property="og:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ '/assets/images/profile-pic.jpg' | absolute_url }}{% endif %}">
+  {% assign portrait = site.static_files | where: "path", "/assets/images/profile-pic.jpg" | first %}
+  {% if page.image and page.image != "" %}
+  <meta property="og:image" content="{{ page.image | absolute_url }}">
+  {% elsif portrait %}
+  <meta property="og:image" content="{{ portrait.path | absolute_url }}">
+  {% endif %}
   <meta property="og:type" content="website">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="{{ '/assets/images/profile-pic.jpg' | relative_url }}">
+  <meta name="twitter:card" content="{% if page.image and page.image != "" or portrait %}summary_large_image{% else %}summary{% endif %}">
+  {% if portrait %}<link rel="icon" href="{{ portrait.path | relative_url }}">{% endif %}
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">

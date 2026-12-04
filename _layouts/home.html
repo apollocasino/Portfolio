@@ -14,8 +14,10 @@ layout: default
       <a href="{{ "/cv/" | relative_url }}">Read my CV</a>
     </p>
   </div>
-  <img class="hero-portrait" src="{{ "/assets/images/profile-pic.jpg" | relative_url }}"
-       alt="Portrait of {{ site.name }}">
+  {% assign portrait = site.static_files | where: "path", "/assets/images/profile-pic.jpg" | first %}
+  {% if portrait %}
+  <img class="hero-portrait" src="{{ portrait.path | relative_url }}" alt="Portrait of {{ site.name }}">
+  {% endif %}
 </div>
 
 {% if site.projects.size > 0 %}

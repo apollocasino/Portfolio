@@ -48,7 +48,7 @@ plugins:
 exclude:
   - README.md
   - _templates/
-  - assets/readme/
+  - private/
   - Gemfile
   - Gemfile.lock
   - vendor/
