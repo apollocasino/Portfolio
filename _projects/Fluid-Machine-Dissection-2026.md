@@ -1,7 +1,7 @@
 ---
 layout: project
 title: Hair Dryer Dissection - Fluid Machine Dissection
-description: Disassembly and reassembly of a fluid machine to better understand practical uses of fluid mechanics. 
+description: Disassembly of a fluid machine to better understand the relevant fluid mechanics used in the device. 
 technologies:
   - Fluid Machines
 featured: false   # change to true to always show this project on your home page
@@ -12,16 +12,14 @@ featured: false   # change to true to always show this project on your home page
 
 ## Project Overview
 
-Our team is conducting a Fluid Machine Dissection
-to better understand the mechanical design,
-components, and operating principles of a fluid machine.
+Our team is dissection a commercial hair dryer. Our goal understand the fluid mechanics used in the hair dryer. After our analysis, we want to validate or invalidate the design of the hairdryer from a fluid mechanical standpoint and a manufacturer standpoint. 
 
 ## Project Goals
 
 - Disassemble and document the machine
 - Identify and analyze major mechanical components
 - Understand the machine's operating principles
-- Document engineering findings
+- Validate or invalidate engineering design of the machine 
 
 ## Project Videos
 
