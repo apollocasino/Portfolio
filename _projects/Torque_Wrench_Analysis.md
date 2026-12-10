@@ -13,7 +13,7 @@ imagealt: "ANSYS total deformation contour of the redesigned torque wrench, maxi
 permalink: /projects/torque-wrench-analysis/
 ---
 
-Name: Apollo Casino
+By: Apollo Casino
 
 Collaborators: Rory Grant
 
