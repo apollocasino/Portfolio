@@ -8,8 +8,12 @@ technologies:
   - System Dynamics
   - Control Systems
 featured: true
+image: /assets/img/rocket-airbrakes/cover-cad.png
+imagealt: "Cornell Rocketry Team CAD renderings of the airbrake assembly in retracted and deployed configurations"
 permalink: /projects/rocket-airbrakes/
 ---
+
+*Cover rendering: Cornell Rocketry Team, Airbrakes Final Design Review, slide 3. Mechanical assembly design credited to the team.*
 
 **By:** Apollo Casino  
 **Collaborators:** Jamie Dalvito and Rory Grant  
@@ -22,7 +26,7 @@ Original group report title: *Brake It Till You Make It: Feedback Control of Roc
 
 **Topic of interest:** Active airbrake control of a high-power rocket during coast.
 
-This portfolio entry organizes the existing group report, with Apollo Casino's individual contribution identified separately. The original report is retained without changes.
+This portfolio entry documents my individual work on linearization and actuator modeling, with the other team members’ analyses included for context. The original group report is retained without changes.
 
 {% assign report = site.static_files | where: "path", "/assets/img/rocket-airbrakes/final-group-report.pdf" | first %}
 {% if report %}
