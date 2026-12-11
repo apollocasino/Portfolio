@@ -8,7 +8,7 @@ technologies:
   - System Dynamics
   - Control Systems
 featured: true
-image: /assets/img/rocket-airbrakes/cover-cad.png
+image: /assets/img/rocket-airbrakes/cover-cad.svg
 imagealt: "Cornell Rocketry Team CAD renderings of the airbrake assembly in retracted and deployed configurations"
 permalink: /projects/rocket-airbrakes/
 ---
