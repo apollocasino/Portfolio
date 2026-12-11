@@ -8,12 +8,12 @@ technologies:
   - System Dynamics
   - Control Systems
 featured: true
-image: /assets/img/rocket-airbrakes/cover-cad.svg
-imagealt: "Cornell Rocketry Team CAD renderings of the airbrake assembly in retracted and deployed configurations"
+image: /assets/img/rocket-airbrakes/cover-split.svg
+imagealt: "Cornell Rocketry airbrakes CAD: full deployed assembly on the left and mechanism close-up on the right"
 permalink: /projects/rocket-airbrakes/
 ---
 
-*Cover rendering: Cornell Rocketry Team, Airbrakes Final Design Review, slide 3. Mechanical assembly design credited to the team.*
+*Cover renderings: Cornell Rocketry Team. Left: full airbrake assembly. Right: detailed mechanism view. Mechanical assembly design credited to the team.*
 
 **By:** Apollo Casino  
 **Collaborators:** Jamie Dalvito and Rory Grant  
